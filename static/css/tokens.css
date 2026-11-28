@@ -1,0 +1,53 @@
+/* static/css/tokens.css */
+
+:root {
+  /* Colours */
+  --emerald: #0D5C3A;
+  --emerald-deep: #09432A;
+  --emerald-light: #E8F5EE;
+  --gold: #B8860B;
+  --gold-light: #FBF3E0;
+  --warm-linen: #FAF8F5;
+  --sand: #F1EFEA;
+  --ink: #1A1A18;
+  --ink-muted: #5C5850;
+  --hairline: #E8E4DC;
+  --night: #111A14;
+  --mint: #5CE6A6;
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Radius */
+  --r-12: 12px;
+  --r-16: 16px;
+  --r-24: 24px;
+  --r-32: 32px;
+  --r-pill: 9999px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--warm-linen);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}

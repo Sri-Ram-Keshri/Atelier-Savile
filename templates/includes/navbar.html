@@ -1,0 +1,29 @@
+<!-- templates/includes/navbar.html -->
+
+<header class="navbar">
+    <div class="container navbar-inner">
+        <!-- Brand -->
+        <a href="{% url 'website:home' %}" class="brand">
+            <div class="brand-badge">S</div>
+            <div class="brand-text">
+                <span class="brand-name">Atelier Savile</span>
+                <span class="brand-sub">BESPOKE &middot; EST. 1984</span>
+            </div>
+        </a>
+
+        <!-- Center Navigation -->
+        <nav>
+            <ul class="nav-links">
+                <li><a href="{% url 'website:home' %}" class="nav-active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+
+        <!-- Right CTA -->
+        <a href="#book-visit" class="btn btn-primary btn-sm">Book a visit &rarr;</a>
+    </div>
+</header>

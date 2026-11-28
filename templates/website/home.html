@@ -1,0 +1,141 @@
+<!-- templates/website/home.html -->
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+{% include 'includes/navbar.html' %}
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <!-- Left Content -->
+            <div>
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">BESPOKE TAILORING &middot; DOORSTEP SERVICE</p>
+                </div>
+
+                <h1 class="hero-title">
+                    Tailored to you.<br>
+                    <em>Delivered</em> to your<br>
+                    door.
+                </h1>
+
+                <p class="hero-desc">
+                    We measure you at home, collect your fabric and make each garment by hand
+                    in our Bengaluru atelier. You can follow every step from measurement to delivery.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#book-visit" class="btn btn-primary">Book a free measurement visit &rarr;</a>
+                    <a href="#services" class="btn btn-outline">Explore garments</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">40+</span>
+                        <span class="stat-label">years of craft</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">12k</span>
+                        <span class="stat-label">garments made</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">4.9&#9733;</span>
+                        <span class="stat-label">client rating</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 3-Photo Collage + Floating Order Card -->
+            <div class="hero-collage-wrap">
+                <div class="hero-collage">
+                    <!-- Tall Left Image -->
+                    <div class="collage-main">
+                        <img
+                            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
+                            alt="Bespoke tailored suit on mannequin"
+                        >
+                    </div>
+
+                    <!-- Stacked Right Images -->
+                    <div class="collage-side">
+                        <div class="collage-small">
+                            <img
+                                src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80"
+                                alt="Measuring tape and tailoring craft"
+                            >
+                        </div>
+                        <div class="collage-small">
+                            <img
+                                src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=80"
+                                alt="Bespoke fabric swatches"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Live Order Card -->
+                <div class="floating-order-card">
+                    <div class="order-card-top">
+                        <span class="order-id">ATL-1035</span>
+                        <span class="order-status-pill">Stitching</span>
+                    </div>
+                    <p class="order-card-title">3 &times; White Poplin Shirts</p>
+                    <div class="order-progress-track">
+                        <div class="order-progress-fill" style="width: 58%;"></div>
+                    </div>
+                    <p class="order-card-meta">STEP 7/12 &middot; READY BY 27 JUN</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Static 12-Stage Pipeline Band -->
+    <section class="stages-band" aria-label="Order production stages">
+        <div class="container">
+            <p class="stages-eyebrow">ONE ORDER &middot; TWELVE STAGES &middot; FULLY TRACKED</p>
+
+            <div class="stages-flow">
+                <span class="stage-pill"><span class="stage-num">01</span> Order Created</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">02</span> Measurement Assigned</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">03</span> Measurement Completed</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">04</span> Fabric Collected</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">05</span> Measurement Approved</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">06</span> Cutting</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">07</span> Stitching</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">08</span> Finishing</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">09</span> Quality Check</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">10</span> Ready for Delivery</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">11</span> Out for Delivery</span>
+                <span class="stage-arrow" aria-hidden="true">&rarr;</span>
+
+                <span class="stage-pill"><span class="stage-num">12</span> Delivered</span>
+            </div>
+        </div>
+    </section>
+
+</main>
+{% include 'includes/footer.html' %}
+{% endblock %}
