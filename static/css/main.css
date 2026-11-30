@@ -1481,6 +1481,745 @@
   }
 }
 
+/* =========================================
+   Services Page
+   ========================================= */
+.services-hero {
+  padding: 56px 0 64px;
+  background-color: var(--warm-linen);
+}
+
+.services-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.services-hero-title {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  margin-bottom: 22px;
+}
+
+.services-hero-title em {
+  font-style: italic;
+  color: var(--emerald);
+}
+
+.services-hero-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  max-width: 480px;
+}
+
+/* Framed Hero Image */
+.services-hero-visual {
+  position: relative;
+  padding: 16px 0 0 16px;
+}
+
+.services-hero-frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 16px;
+  bottom: 16px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  pointer-events: none;
+}
+
+.services-hero-media {
+  position: relative;
+  z-index: 1;
+  height: 360px;
+  border-radius: var(--r-24);
+  overflow: hidden;
+  background-color: var(--sand);
+  box-shadow: 0 20px 44px rgba(17, 26, 20, 0.08);
+}
+
+.services-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Services Feature Cards */
+.services-list-section {
+  padding: 16px 0 96px;
+  background-color: var(--warm-linen);
+}
+
+.services-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.service-feature-card {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  overflow: hidden;
+  min-height: 520px;
+}
+
+.service-card-media {
+  position: relative;
+  background-color: var(--night);
+  min-height: 360px;
+}
+
+.service-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.service-card-body {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.service-num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.service-tag-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  background-color: var(--sand);
+  padding: 6px 14px;
+  border-radius: var(--r-pill);
+  text-transform: uppercase;
+}
+
+.service-card-title {
+  font-family: var(--font-serif);
+  font-size: 38px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.service-card-subtitle {
+  font-size: 15px;
+  color: var(--ink-muted);
+  margin-bottom: 28px;
+}
+
+.service-checklist {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  margin-bottom: 36px;
+}
+
+.service-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.service-card-footer {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.service-price-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.service-price-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.service-price-value {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+/* Reversed Card Variant (Even Numbers: 02, 04, 06) */
+.service-feature-card-reverse .service-card-body {
+  padding: 40px 32px;
+}
+
+.service-feature-card-reverse .service-card-body {
+  padding: 40px 36px;
+}
+
+@media (max-width: 960px) {
+  .services-hero-grid,
+  .service-feature-card {
+    grid-template-columns: 1fr;
+  }
+  .services-hero-title {
+    font-size: 40px;
+  }
+  .service-card-body {
+    padding: 32px 28px;
+  }
+  .service-feature-card-reverse .service-card-media {
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-checklist {
+    grid-template-columns: 1fr;
+  }
+  .service-card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Fabric Library Section (Night Surface) */
+.fabric-library-section {
+  background-color: var(--night);
+  color: var(--warm-linen);
+  padding: 88px 0 96px;
+}
+
+.fabric-header {
+  max-width: 560px;
+  margin-bottom: 48px;
+}
+
+.fabric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.fabric-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--r-16);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.fabric-card:hover {
+  border-color: rgba(92, 230, 166, 0.35);
+  transform: translateY(-2px);
+}
+
+.fabric-media {
+  height: 185px;
+  background-color: #19241D;
+  overflow: hidden;
+}
+
+.fabric-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fabric-body {
+  padding: 20px;
+}
+
+.fabric-name {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.fabric-meta {
+  font-size: 12px;
+  color: rgba(250, 248, 245, 0.6);
+  line-height: 1.4;
+}
+
+@media (max-width: 960px) {
+  .fabric-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .fabric-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Also From The Atelier Section */
+.extra-services-section {
+  padding: 88px 0 72px;
+  background-color: var(--warm-linen);
+}
+
+.extra-services-header {
+  margin-bottom: 40px;
+}
+
+.extra-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.extra-service-card {
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.extra-service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(17, 26, 20, 0.08);
+}
+
+.extra-service-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--emerald-light);
+  color: var(--emerald);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.extra-service-title {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+
+.extra-service-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin-bottom: 24px;
+}
+
+.extra-service-price {
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+@media (max-width: 960px) {
+  .extra-services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .extra-services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   How It Works Page — Detailed Step Cards
+   ========================================= */
+.hiw-detail-section {
+  padding: 16px 0 96px;
+  background-color: var(--warm-linen);
+}
+
+.hiw-detail-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hiw-detail-card {
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  padding: 36px 40px;
+  display: grid;
+  grid-template-columns: auto 1fr 1.05fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.hiw-detail-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hiw-detail-num {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1;
+  color: rgba(184, 134, 11, 0.55);
+  min-width: 56px;
+}
+
+.hiw-detail-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--r-16);
+  background-color: var(--emerald);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hiw-detail-title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.hiw-detail-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  max-width: 380px;
+}
+
+.hiw-detail-checklist-box {
+  background-color: var(--warm-linen);
+  border-radius: var(--r-16);
+  padding: 22px 26px;
+}
+
+.hiw-detail-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hiw-detail-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.hiw-check-icon {
+  color: var(--emerald);
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .hiw-detail-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 24px;
+  }
+  .hiw-detail-desc {
+    max-width: 100%;
+  }
+}
+
+/* Order Stages 12-Card Grid (Night Surface) */
+.order-stages-section {
+  background-color: var(--night);
+  color: var(--warm-linen);
+  padding: 88px 0 80px;
+}
+
+.order-stages-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 52px;
+}
+
+.order-stages-eyebrow-wrap {
+  justify-content: center;
+}
+
+.order-stages-desc {
+  margin: 0 auto;
+}
+
+.order-stages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stage-grid-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--r-16);
+  padding: 22px 22px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.stage-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.stage-card-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.stage-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.stage-dot-gold {
+  background-color: var(--gold);
+}
+
+.stage-dot-mint {
+  background-color: var(--mint);
+}
+
+.stage-dot-muted {
+  background-color: rgba(250, 248, 245, 0.55);
+}
+
+.stage-card-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.stage-card-desc {
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(250, 248, 245, 0.62);
+}
+
+.order-stages-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: rgba(250, 248, 245, 0.72);
+}
+
+@media (max-width: 960px) {
+  .order-stages-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .order-stages-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Turnaround Time & Delivery Areas Section */
+.delivery-info-section {
+  padding: 88px 0 96px;
+  background-color: var(--warm-linen);
+}
+
+.delivery-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.info-panel-card {
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  padding: 36px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.info-icon-gold {
+  background-color: var(--gold-light);
+  color: var(--gold);
+}
+
+.info-icon-emerald {
+  background-color: var(--emerald-light);
+  color: var(--emerald);
+}
+
+.info-panel-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.info-panel-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  margin-bottom: 26px;
+  max-width: 440px;
+}
+
+/* Turnaround Rows */
+.turnaround-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-top: 4px;
+}
+
+.turnaround-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.turnaround-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.turnaround-garment {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.turnaround-days {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--emerald);
+  white-space: nowrap;
+}
+
+/* Delivery Area Pills */
+.area-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.area-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  background-color: var(--warm-linen);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: default;
+}
+
+@media (max-width: 960px) {
+  .delivery-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .info-panel-card {
+    padding: 28px 24px;
+  }
+}
+
 /* Footer (Night Inverse Surface) */
 .site-footer {
   background-color: var(--night);

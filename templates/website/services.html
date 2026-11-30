@@ -1,0 +1,581 @@
+<!-- templates/website/services.html -->
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Services & Garments — Atelier Savile{% endblock %}
+
+{% block content %}
+{% include 'includes/navbar.html' %}
+
+<main>
+    <!-- Section 1: Services Hero -->
+    <section class="services-hero">
+        <div class="container services-hero-grid">
+            <!-- Left Content -->
+            <div>
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">SERVICES &amp; GARMENTS</p>
+                </div>
+
+                <h1 class="services-hero-title">
+                    Made to measure, <em>for<br>every occasion.</em>
+                </h1>
+
+                <p class="services-hero-desc">
+                    Six garment categories, 300+ fabrics and alterations. Every order includes a doorstep measurement visit, fabric pick-up and one free fitting.
+                </p>
+            </div>
+
+            <!-- Right Framed Image -->
+            <div class="services-hero-visual">
+                <div class="services-hero-frame" aria-hidden="true"></div>
+                <div class="services-hero-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=900&q=80"
+                        alt="Close-up of bespoke tailored grey suit lapel and pocket square"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Garment Catalogue List -->
+    <section class="services-list-section">
+        <div class="container services-stack">
+
+            <!-- Card 01: 2-Piece Suits -->
+            <article class="service-feature-card">
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"
+                        alt="2-Piece Bespoke Suit"
+                    >
+                </div>
+
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">01</span>
+                        <span class="service-tag-pill">JACKET + TROUSER</span>
+                    </div>
+
+                    <h2 class="service-card-title">2-Piece Suits</h2>
+                    <p class="service-card-subtitle">Bespoke canvassed construction</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Half or full canvas</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Peak, notch or shawl lapel</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Functional cuff buttons</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Lining in silk or Bemberg</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;12,990</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 02: Formal Shirts (Reversed Layout) -->
+            <article class="service-feature-card service-feature-card-reverse">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">02</span>
+                        <span class="service-tag-pill">SINGLE PIECE</span>
+                    </div>
+
+                    <h2 class="service-card-title">Formal Shirts</h2>
+                    <p class="service-card-subtitle">Hand-finished collars &amp; cuffs</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>12 collar styles</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>French or barrel cuffs</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Monogram on request</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Mother-of-pearl buttons</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;2,490</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+                        alt="Bespoke Formal Shirts"
+                    >
+                </div>
+            </article>
+
+            <!-- Card 03: Trousers & Pants -->
+            <article class="service-feature-card">
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80"
+                        alt="Precision-cut Trousers and Pants"
+                    >
+                </div>
+
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">03</span>
+                        <span class="service-tag-pill">SINGLE PIECE</span>
+                    </div>
+
+                    <h2 class="service-card-title">Trousers &amp; Pants</h2>
+                    <p class="service-card-subtitle">Precision-cut, comfort-rise</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Flat-front or pleated</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Side adjusters or belt loops</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Rise cut to your body</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Turn-ups optional</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;1,990</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 04: Kurta Sets (Reversed Layout) -->
+            <article class="service-feature-card service-feature-card-reverse">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">04</span>
+                        <span class="service-tag-pill">KURTA + PYJAMA</span>
+                    </div>
+
+                    <h2 class="service-card-title">Kurta Sets</h2>
+                    <p class="service-card-subtitle">Festive &amp; occasion wear</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Straight, A-line or Pathani</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Hand-embroidered yokes</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Matching pyjama or churidar</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Festive or everyday weight</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;4,990</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=80"
+                        alt="Festive Kurta Sets"
+                    >
+                </div>
+            </article>
+
+            <!-- Card 05: Bandhgala & Sherwani -->
+            <article class="service-feature-card">
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=900&q=80"
+                        alt="Bandhgala and Sherwani ceremonial wear"
+                    >
+                </div>
+
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">05</span>
+                        <span class="service-tag-pill">JACKET + TROUSER</span>
+                    </div>
+
+                    <h2 class="service-card-title">Bandhgala &amp; Sherwani</h2>
+                    <p class="service-card-subtitle">Ceremonial masterwork</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Raw silk and brocade</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Zardozi hand-work</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Matching safa and stole</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Bridal timeline available</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;24,990</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 06: Blouse & Ethnic Wear (Reversed Layout) -->
+            <article class="service-feature-card service-feature-card-reverse">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <span class="service-num">06</span>
+                        <span class="service-tag-pill">SINGLE PIECE</span>
+                    </div>
+
+                    <h2 class="service-card-title">Blouse &amp; Ethnic Wear</h2>
+                    <p class="service-card-subtitle">Made to your drape</p>
+
+                    <ul class="service-checklist">
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Princess, katori or padded cut</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Custom neck depths</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Latkan and tassel work</span>
+                        </li>
+                        <li>
+                            <span class="feature-check" aria-hidden="true">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </span>
+                            <span>Fitted to your saree drape</span>
+                        </li>
+                    </ul>
+
+                    <div class="service-card-footer">
+                        <div class="service-price-block">
+                            <span class="service-price-label">STARTING FROM</span>
+                            <span class="service-price-value">&#8377;2,990</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Book this garment &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="service-card-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+                        alt="Embroidered Blouse and Ethnic Wear"
+                    >
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Fabric Library Section -->
+    <section class="fabric-library-section" id="fabric-library">
+        <div class="container">
+            <div class="fabric-header">
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hiw-eyebrow">FABRIC LIBRARY</p>
+                </div>
+
+                <h2 class="hiw-title">
+                    Use our fabric, <em>or bring your own.</em>
+                </h2>
+
+                <p class="hiw-desc">
+                    Choose from 300+ fabrics from mills we know well. If you have your own cloth, our specialist collects it, photographs it and checks it at your door.
+                </p>
+            </div>
+
+            <div class="fabric-grid">
+                <!-- Card 1: Italian Merino Wool -->
+                <article class="fabric-card">
+                    <div class="fabric-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=600&q=80"
+                            alt="Italian Merino Wool fabric swatches"
+                        >
+                    </div>
+                    <div class="fabric-body">
+                        <h3 class="fabric-name">Italian Merino Wool</h3>
+                        <p class="fabric-meta">Biella, Italy &middot; Suits, tuxedos</p>
+                    </div>
+                </article>
+
+                <!-- Card 2: Belgian Linen -->
+                <article class="fabric-card">
+                    <div class="fabric-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=600&q=80"
+                            alt="Belgian Linen fabric texture"
+                        >
+                    </div>
+                    <div class="fabric-body">
+                        <h3 class="fabric-name">Belgian Linen</h3>
+                        <p class="fabric-meta">Flanders &middot; Summer shirts, kurtas</p>
+                    </div>
+                </article>
+
+                <!-- Card 3: Egyptian Cotton -->
+                <article class="fabric-card">
+                    <div class="fabric-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=600&q=80"
+                            alt="Egyptian Cotton shirting fabric"
+                        >
+                    </div>
+                    <div class="fabric-body">
+                        <h3 class="fabric-name">Egyptian Cotton</h3>
+                        <p class="fabric-meta">Giza &middot; Formal shirts</p>
+                    </div>
+                </article>
+
+                <!-- Card 4: Banarasi & Raw Silk -->
+                <article class="fabric-card">
+                    <div class="fabric-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80"
+                            alt="Banarasi and Raw Silk ethnic fabric"
+                        >
+                    </div>
+                    <div class="fabric-body">
+                        <h3 class="fabric-name">Banarasi &amp; Raw Silk</h3>
+                        <p class="fabric-meta">Varanasi &middot; Sherwani, blouses</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Also From The Atelier Section -->
+    <section class="extra-services-section" id="alterations">
+        <div class="container">
+            <div class="extra-services-header">
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">ALSO FROM THE ATELIER</p>
+                </div>
+
+                <h2 class="section-title">
+                    Alterations, repairs <em>and more.</em>
+                </h2>
+            </div>
+
+            <div class="extra-services-grid">
+                <!-- Card 1: Alterations -->
+                <article class="extra-service-card">
+                    <div class="extra-service-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                            <path d="M3 3v5h5"></path>
+                            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+                            <path d="M16 16h5v5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="extra-service-title">Alterations</h3>
+                    <p class="extra-service-desc">
+                        Resizing, tapering and hemming for garments from any brand.
+                    </p>
+                    <span class="extra-service-price">from &#8377;390</span>
+                </article>
+
+                <!-- Card 2: Restyling -->
+                <article class="extra-service-card">
+                    <div class="extra-service-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="6" cy="6" r="3"></circle>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                            <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                            <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="extra-service-title">Restyling</h3>
+                    <p class="extra-service-desc">
+                        Update an old suit or lehenga to a modern cut.
+                    </p>
+                    <span class="extra-service-price">from &#8377;1,490</span>
+                </article>
+
+                <!-- Card 3: Embroidery -->
+                <article class="extra-service-card">
+                    <div class="extra-service-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                            <path d="M5 3v4"></path>
+                            <path d="M19 17v4"></path>
+                            <path d="M3 5h4"></path>
+                            <path d="M17 19h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="extra-service-title">Embroidery</h3>
+                    <p class="extra-service-desc">
+                        Monograms, zardozi and thread-work done by hand.
+                    </p>
+                    <span class="extra-service-price">from &#8377;690</span>
+                </article>
+
+                <!-- Card 4: Corporate & groups -->
+                <article class="extra-service-card">
+                    <div class="extra-service-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="extra-service-title">Corporate &amp; groups</h3>
+                    <p class="extra-service-desc">
+                        Weddings, uniforms and team outfits with group measurement days.
+                    </p>
+                    <span class="extra-service-price">on quote</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Banner Section (Reused from Home) -->
+    <section class="cta-banner-section" id="book-visit">
+        <div class="container">
+            <div class="cta-banner">
+                <div class="cta-ring cta-ring-outer" aria-hidden="true"></div>
+                <div class="cta-ring cta-ring-inner" aria-hidden="true"></div>
+
+                <div class="cta-banner-copy">
+                    <div class="hero-eyebrow-wrap">
+                        <span class="eyebrow-line"></span>
+                        <p class="hiw-eyebrow">YOUR FIRST FITTING</p>
+                    </div>
+
+                    <h2 class="cta-banner-title">
+                        The atelier comes to you &mdash; this week.
+                    </h2>
+
+                    <p class="cta-banner-desc">
+                        Book a free doorstep measurement visit. Bring your own cloth, or choose from 300+ fabrics.
+                    </p>
+                </div>
+
+                <div class="cta-banner-actions">
+                    <a href="#" class="cta-btn cta-btn-mint">Book a visit &rarr;</a>
+                    <a href="tel:+918041101984" class="cta-btn cta-btn-outline">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        Call the atelier
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+{% include 'includes/footer.html' %}
+{% endblock %}

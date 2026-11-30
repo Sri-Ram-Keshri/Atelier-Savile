@@ -14,9 +14,15 @@
         <!-- Center Navigation -->
         <nav>
             <ul class="nav-links">
-                <li><a href="{% url 'website:home' %}" class="nav-active">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#how-it-works">How It Works</a></li>
+                <li>
+                    <a href="{% url 'website:home' %}" class="{% if request.resolver_match.url_name == 'home' %}nav-active{% endif %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'website:services' %}" class="{% if request.resolver_match.url_name == 'services' %}nav-active{% endif %}">Services</a>
+                </li>
+                <li>
+                    <a href="{% url 'website:how_it_works' %}" class="{% if request.resolver_match.url_name == 'how_it_works' %}nav-active{% endif %}">How It Works</a>
+                </li>
                 <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#faq">FAQ</a></li>

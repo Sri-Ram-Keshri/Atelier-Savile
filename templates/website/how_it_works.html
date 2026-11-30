@@ -1,0 +1,435 @@
+<!-- templates/website/how_it_works.html -->
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}How It Works — Atelier Savile{% endblock %}
+
+{% block content %}
+{% include 'includes/navbar.html' %}
+
+<main>
+    <!-- Section 1: How It Works Hero -->
+    <section class="services-hero">
+        <div class="container services-hero-grid">
+            <!-- Left Content -->
+            <div>
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">HOW IT WORKS</p>
+                </div>
+
+                <h1 class="services-hero-title">
+                    From your doorstep <em>and<br>back again.</em>
+                </h1>
+
+                <p class="services-hero-desc">
+                    One visit for measurements and fabric pick-up. Then 12 tracked stages in the atelier, and delivery to your door in about two weeks.
+                </p>
+            </div>
+
+            <!-- Right Framed Image -->
+            <div class="services-hero-visual">
+                <div class="services-hero-frame" aria-hidden="true"></div>
+                <div class="services-hero-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80"
+                        alt="Measuring tape, thread spool, and tailoring buttons on silk fabric"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: 4 Detailed Step Cards -->
+    <section class="hiw-detail-section">
+        <div class="container hiw-detail-stack">
+
+            <!-- Step 01 -->
+            <article class="hiw-detail-card">
+                <div class="hiw-detail-badge-group">
+                    <span class="hiw-detail-num">01</span>
+                    <div class="hiw-detail-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hiw-detail-copy">
+                    <h2 class="hiw-detail-title">Book online</h2>
+                    <p class="hiw-detail-desc">
+                        Pick a garment and a 2-hour measurement slot that suits you &mdash; app, website or WhatsApp.
+                    </p>
+                </div>
+
+                <div class="hiw-detail-checklist-box">
+                    <ul class="hiw-detail-checklist">
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Choose a garment and fabric</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Pick a 2-hour slot, 7 days a week</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Pay online, or in cash at the visit</span>
+                        </li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Step 02 -->
+            <article class="hiw-detail-card">
+                <div class="hiw-detail-badge-group">
+                    <span class="hiw-detail-num">02</span>
+                    <div class="hiw-detail-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path>
+                            <path d="m14.5 12.5 2-2"></path>
+                            <path d="m11.5 9.5 2-2"></path>
+                            <path d="m8.5 6.5 2-2"></path>
+                            <path d="m17.5 15.5 2-2"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hiw-detail-copy">
+                    <h2 class="hiw-detail-title">We measure at home</h2>
+                    <p class="hiw-detail-desc">
+                        A trained specialist takes 20+ measurements and collects your fabric at your door.
+                    </p>
+                </div>
+
+                <div class="hiw-detail-checklist-box">
+                    <ul class="hiw-detail-checklist">
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>A specialist with 5+ years&rsquo; training</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>20+ measurements, saved to your profile</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Fabric photographed and recorded at pick-up</span>
+                        </li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Step 03 -->
+            <article class="hiw-detail-card">
+                <div class="hiw-detail-badge-group">
+                    <span class="hiw-detail-num">03</span>
+                    <div class="hiw-detail-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="6" cy="6" r="3"></circle>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                            <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                            <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hiw-detail-copy">
+                    <h2 class="hiw-detail-title">Handcrafted in atelier</h2>
+                    <p class="hiw-detail-desc">
+                        A master tailor approves your measurements; then cutting, stitching, finishing and quality check.
+                    </p>
+                </div>
+
+                <div class="hiw-detail-checklist-box">
+                    <ul class="hiw-detail-checklist">
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>A master tailor checks your measurements</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Your pattern is drafted and the cloth cut</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>14-point quality check before packing</span>
+                        </li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Step 04 -->
+            <article class="hiw-detail-card">
+                <div class="hiw-detail-badge-group">
+                    <span class="hiw-detail-num">04</span>
+                    <div class="hiw-detail-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hiw-detail-copy">
+                    <h2 class="hiw-detail-title">Delivered to your door</h2>
+                    <p class="hiw-detail-desc">
+                        Delivered in a garment bag. You confirm receipt with a one-time code.
+                    </p>
+                </div>
+
+                <div class="hiw-detail-checklist-box">
+                    <ul class="hiw-detail-checklist">
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Delivered in a garment bag</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>You share a one-time code to confirm receipt</span>
+                        </li>
+                        <li>
+                            <svg class="hiw-check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Free alterations within 7 days</span>
+                        </li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Section 3: 12 Order Stages Grid -->
+    <section class="order-stages-section" id="order-stages">
+        <div class="container">
+            <div class="order-stages-header">
+                <div class="hero-eyebrow-wrap order-stages-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hiw-eyebrow">ORDER STAGES</p>
+                </div>
+
+                <h2 class="hiw-title">
+                    The <em>12 stages</em> of every order.
+                </h2>
+
+                <p class="hiw-desc order-stages-desc">
+                    Each stage is confirmed by our team, and the app notifies you when your order moves to the next one.
+                </p>
+            </div>
+
+            <div class="order-stages-grid">
+                <!-- 01 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">01</span>
+                        <span class="stage-dot stage-dot-gold" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Order Created</h3>
+                    <p class="stage-card-desc">Order placed by customer, awaiting slot allocation</p>
+                </article>
+
+                <!-- 02 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">02</span>
+                        <span class="stage-dot stage-dot-gold" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Measurement Assigned</h3>
+                    <p class="stage-card-desc">Field specialist assigned for doorstep visit</p>
+                </article>
+
+                <!-- 03 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">03</span>
+                        <span class="stage-dot stage-dot-gold" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Measurement Completed</h3>
+                    <p class="stage-card-desc">Measurements taken and logged by specialist</p>
+                </article>
+
+                <!-- 04 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">04</span>
+                        <span class="stage-dot stage-dot-gold" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Fabric Collected</h3>
+                    <p class="stage-card-desc">Customer raw fabric collected and inspected</p>
+                </article>
+
+                <!-- 05 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">05</span>
+                        <span class="stage-dot stage-dot-mint" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Measurement Approved</h3>
+                    <p class="stage-card-desc">Master tailor verified specs and cutting allowances</p>
+                </article>
+
+                <!-- 06 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">06</span>
+                        <span class="stage-dot stage-dot-mint" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Cutting</h3>
+                    <p class="stage-card-desc">Cloth chalking and precision pattern cutting</p>
+                </article>
+
+                <!-- 07 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">07</span>
+                        <span class="stage-dot stage-dot-mint" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Stitching</h3>
+                    <p class="stage-card-desc">Handcrafted stitching and lining assembly</p>
+                </article>
+
+                <!-- 08 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">08</span>
+                        <span class="stage-dot stage-dot-mint" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Finishing</h3>
+                    <p class="stage-card-desc">Buttonhole craft, hand hems and steam pressing</p>
+                </article>
+
+                <!-- 09 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">09</span>
+                        <span class="stage-dot stage-dot-muted" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Quality Check</h3>
+                    <p class="stage-card-desc">14-point fit, seam tolerance and defect audit</p>
+                </article>
+
+                <!-- 10 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">10</span>
+                        <span class="stage-dot stage-dot-muted" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Ready for Delivery</h3>
+                    <p class="stage-card-desc">Garment packaged in luxury garment bag</p>
+                </article>
+
+                <!-- 11 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">11</span>
+                        <span class="stage-dot stage-dot-muted" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Out for Delivery</h3>
+                    <p class="stage-card-desc">Delivery associate en route with secure package</p>
+                </article>
+
+                <!-- 12 -->
+                <article class="stage-grid-card">
+                    <div class="stage-card-top">
+                        <span class="stage-card-num">12</span>
+                        <span class="stage-dot stage-dot-muted" aria-hidden="true"></span>
+                    </div>
+                    <h3 class="stage-card-title">Delivered</h3>
+                    <p class="stage-card-desc">Verified via customer OTP and handed over</p>
+                </article>
+            </div>
+
+            <!-- Legend -->
+            <div class="order-stages-legend">
+                <span class="legend-item">
+                    <span class="stage-dot stage-dot-gold" aria-hidden="true"></span>
+                    At your doorstep
+                </span>
+                <span class="legend-item">
+                    <span class="stage-dot stage-dot-mint" aria-hidden="true"></span>
+                    In the atelier
+                </span>
+                <span class="legend-item">
+                    <span class="stage-dot stage-dot-muted" aria-hidden="true"></span>
+                    Quality check &amp; delivery
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Turnaround Time & Delivery Areas -->
+    <section class="delivery-info-section">
+        <div class="container delivery-info-grid">
+
+            <!-- Left Card: How long it takes -->
+            <article class="info-panel-card">
+                <div class="info-icon-circle info-icon-gold" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+
+                <h2 class="info-panel-title">How long it takes</h2>
+
+                <ul class="turnaround-list">
+                    <li class="turnaround-row">
+                        <span class="turnaround-garment">Shirts &amp; trousers</span>
+                        <span class="turnaround-days">7&ndash;10 days</span>
+                    </li>
+                    <li class="turnaround-row">
+                        <span class="turnaround-garment">Suits &amp; kurta sets</span>
+                        <span class="turnaround-days">12&ndash;15 days</span>
+                    </li>
+                    <li class="turnaround-row">
+                        <span class="turnaround-garment">Sherwani &amp; bridal</span>
+                        <span class="turnaround-days">21&ndash;30 days</span>
+                    </li>
+                    <li class="turnaround-row">
+                        <span class="turnaround-garment">Express (selected garments)</span>
+                        <span class="turnaround-days">72 hours</span>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Right Card: Where we deliver -->
+            <article class="info-panel-card">
+                <div class="info-icon-circle info-icon-emerald" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                </div>
+
+                <h2 class="info-panel-title">Where we deliver</h2>
+                <p class="info-panel-desc">
+                    Free doorstep visits across Bengaluru. Visits beyond 30 km of the atelier cost &#8377;199.
+                </p>
+
+                <div class="area-pills">
+                    <span class="area-pill">Indiranagar</span>
+                    <span class="area-pill">Koramangala</span>
+                    <span class="area-pill">HSR Layout</span>
+                    <span class="area-pill">Jayanagar</span>
+                    <span class="area-pill">Whitefield</span>
+                    <span class="area-pill">JP Nagar</span>
+                    <span class="area-pill">Malleshwaram</span>
+                    <span class="area-pill">Banaswadi</span>
+                    <span class="area-pill">Hebbal</span>
+                    <span class="area-pill">Sarjapur Road</span>
+                    <span class="area-pill">Electronic City</span>
+                    <span class="area-pill">Yelahanka</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+{% include 'includes/footer.html' %}
+{% endblock %}
