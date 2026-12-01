@@ -1,0 +1,139 @@
+<!-- templates/website/about.html -->
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Us — Atelier Savile{% endblock %}
+
+{% block content %}
+{% include 'includes/navbar.html' %}
+
+<main>
+    <!-- Section 1: Our Story Hero -->
+    <section class="services-hero">
+        <div class="container services-hero-grid">
+            <!-- Left Content -->
+            <div>
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">OUR STORY</p>
+                </div>
+
+                <h1 class="services-hero-title">
+                    Forty years <em>in one<br>tailoring shop.</em>
+                </h1>
+
+                <p class="services-hero-desc">
+                    We started in 1984 as a two-chair shop on Museum Road. Three generations later we still cut by hand. Today we also come to your door.
+                </p>
+            </div>
+
+            <!-- Right Framed Image -->
+            <div class="services-hero-visual">
+                <div class="services-hero-frame" aria-hidden="true"></div>
+                <div class="services-hero-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80"
+                        alt="Tailors taking bespoke measurements in the atelier"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Founder Quote -->
+    <section class="founder-quote-section">
+        <div class="container">
+            <figure class="founder-quote-block">
+                <blockquote class="founder-quote-text">
+                    &ldquo;Good tailoring should take time in the workshop, not in the customer&rsquo;s day.&rdquo;
+                </blockquote>
+                <figcaption class="founder-quote-author">
+                    &mdash; RAMESH SAVILE, FOUNDER
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Section 3: Our History / Milestones -->
+    <section class="milestones-section" id="history">
+        <div class="container">
+            <div class="milestones-header">
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">OUR HISTORY</p>
+                </div>
+
+                <h2 class="section-title milestones-title">
+                    Milestones <em>since 1984.</em>
+                </h2>
+            </div>
+
+            <div class="milestones-grid">
+                <!-- 1984 -->
+                <article class="milestone-item">
+                    <div class="milestone-track" aria-hidden="true">
+                        <span class="milestone-dot"></span>
+                        <span class="milestone-line"></span>
+                    </div>
+                    <h3 class="milestone-year">1984</h3>
+                    <p class="milestone-desc">
+                        Ramesh Savile opens a two-chair tailoring shop on Museum Road.
+                    </p>
+                </article>
+
+                <!-- 1998 -->
+                <article class="milestone-item">
+                    <div class="milestone-track" aria-hidden="true">
+                        <span class="milestone-dot"></span>
+                        <span class="milestone-line"></span>
+                    </div>
+                    <h3 class="milestone-year">1998</h3>
+                    <p class="milestone-desc">
+                        Begins cutting wedding sherwanis for Bengaluru families.
+                    </p>
+                </article>
+
+                <!-- 2012 -->
+                <article class="milestone-item">
+                    <div class="milestone-track" aria-hidden="true">
+                        <span class="milestone-dot"></span>
+                        <span class="milestone-line"></span>
+                    </div>
+                    <h3 class="milestone-year">2012</h3>
+                    <p class="milestone-desc">
+                        Second generation joins and brings in Italian and Belgian mills.
+                    </p>
+                </article>
+
+                <!-- 2021 -->
+                <article class="milestone-item">
+                    <div class="milestone-track" aria-hidden="true">
+                        <span class="milestone-dot"></span>
+                        <span class="milestone-line"></span>
+                    </div>
+                    <h3 class="milestone-year">2021</h3>
+                    <p class="milestone-desc">
+                        Launches doorstep measurement in four neighbourhoods.
+                    </p>
+                </article>
+
+                <!-- 2025 -->
+                <article class="milestone-item">
+                    <div class="milestone-track" aria-hidden="true">
+                        <span class="milestone-dot"></span>
+                        <span class="milestone-line"></span>
+                    </div>
+                    <h3 class="milestone-year">2025</h3>
+                    <p class="milestone-desc">
+                        Launches the app with 12-stage order tracking. 12,000+ garments made.
+                    </p>
+                    <span class="milestone-badge">Today</span>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+{% include 'includes/footer.html' %}
+{% endblock %}
