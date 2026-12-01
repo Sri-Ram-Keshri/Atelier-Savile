@@ -2695,6 +2695,243 @@
   }
 }
 
+/* About Page — Values / How We Work Section */
+.values-section {
+  background-color: var(--sand);
+  padding: 88px 0 96px;
+}
+
+.values-header {
+  margin-bottom: 44px;
+}
+
+.values-title {
+  font-size: 46px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.value-card {
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  padding: 34px 28px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(17, 26, 20, 0.06);
+}
+
+.value-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--emerald);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  flex-shrink: 0;
+}
+
+.value-card-title {
+  font-family: var(--font-serif);
+  font-size: 23px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.value-card-desc {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+/* About Page — Our Team Section */
+.team-section {
+  background-color: var(--warm-linen);
+  padding: 88px 0 104px;
+}
+
+.team-header {
+  margin-bottom: 48px;
+}
+
+.team-title {
+  font-size: 46px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card-offset {
+  margin-top: 40px;
+}
+
+.team-media {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--r-24);
+  overflow: hidden;
+  background-color: var(--sand);
+  margin-bottom: 18px;
+}
+
+.team-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.team-card:hover .team-media img {
+  transform: scale(1.03);
+}
+
+.team-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.team-role {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.team-exp {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+@media (max-width: 960px) {
+  .values-grid,
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 20px;
+  }
+  .team-card-offset {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .values-title,
+  .team-title {
+    font-size: 34px;
+  }
+  .values-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* About Page — Final Stats Strip */
+.about-stats-section {
+  background-color: var(--warm-linen);
+  padding: 0 0 96px;
+}
+
+.about-stats-card {
+  background-color: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-24);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+}
+
+.about-stat-item {
+  padding: 48px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-right: 1px solid var(--hairline);
+}
+
+.about-stat-item:last-child {
+  border-right: none;
+}
+
+.about-stat-num {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--emerald);
+}
+
+.about-stat-label {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 960px) {
+  .about-stats-card {
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-stat-item {
+    padding: 36px 20px;
+    border-right: none;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .about-stat-item:nth-child(odd) {
+    border-right: 1px solid var(--hairline);
+  }
+  .about-stat-item:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-stats-card {
+    grid-template-columns: 1fr;
+  }
+  .about-stat-item {
+    border-right: none !important;
+    border-bottom: 1px solid var(--hairline) !important;
+  }
+  .about-stat-item:last-child {
+    border-bottom: none !important;
+  }
+  .about-stat-num {
+    font-size: 38px;
+  }
+}
 
 
 /* Footer (Night Inverse Surface) */
