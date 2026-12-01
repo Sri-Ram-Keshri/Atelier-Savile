@@ -10,3 +10,9 @@ def services(request):
 
 def how_it_works(request):
     return render(request, 'website/how_it_works.html')
+
+def pricing(request):
+    return render(request, 'website/pricing.html')
+
+def about(request):
+    return render(request, 'website/about.html')

@@ -23,8 +23,12 @@
                 <li>
                     <a href="{% url 'website:how_it_works' %}" class="{% if request.resolver_match.url_name == 'how_it_works' %}nav-active{% endif %}">How It Works</a>
                 </li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#about">About</a></li>
+                <li>
+                    <a href="{% url 'website:pricing' %}" class="{% if request.resolver_match.url_name == 'pricing' %}nav-active{% endif %}">Pricing</a>
+                </li>
+                <li>
+                    <a href="{% url 'website:about' %}" class="{% if request.resolver_match.url_name == 'about' %}nav-active{% endif %}">About</a>
+                </li>
                 <li><a href="#faq">FAQ</a></li>
             </ul>
         </nav>

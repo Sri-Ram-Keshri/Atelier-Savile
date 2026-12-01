@@ -1,0 +1,280 @@
+<!-- templates/website/pricing.html -->
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Pricing — Atelier Savile{% endblock %}
+
+{% block content %}
+{% include 'includes/navbar.html' %}
+
+<main>
+    <!-- Section 1: Pricing Hero -->
+    <section class="services-hero">
+        <div class="container services-hero-grid">
+            <!-- Left Content -->
+            <div>
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">PRICING</p>
+                </div>
+
+                <h1 class="services-hero-title">
+                    Clear prices. <em>No hidden<br>charges.</em>
+                </h1>
+
+                <p class="services-hero-desc">
+                    Prices include the doorstep visit, stitching and delivery. Fabric is charged separately if you choose ours. 18% GST is shown on every invoice.
+                </p>
+            </div>
+
+            <!-- Right Framed Image -->
+            <div class="services-hero-visual">
+                <div class="services-hero-frame" aria-hidden="true"></div>
+                <div class="services-hero-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+                        alt="Tailoring fabric swatch book"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Pricing Tiers -->
+    <section class="pricing-tiers-section">
+        <div class="container">
+            <div class="pricing-tiers-grid">
+
+                <!-- Tier 1: Essential -->
+                <article class="pricing-card">
+                    <div class="pricing-card-head">
+                        <h2 class="pricing-tier-name">Essential</h2>
+                        <span class="pricing-tier-badge">EVERYDAY WEAR</span>
+                    </div>
+
+                    <p class="pricing-tier-sub">PER GARMENT, FROM</p>
+                    <p class="pricing-tier-price">&#8377;1,990</p>
+
+                    <ul class="pricing-tier-list">
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Doorstep measurement visit</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Stitching with your own cloth</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Standard finishing</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Delivery in 7&ndash;10 days</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>7-day alteration window</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="pricing-btn pricing-btn-outline">Book Essential &rarr;</a>
+                </article>
+
+                <!-- Tier 2: Signature (Featured Emerald) -->
+                <article class="pricing-card pricing-card-featured">
+                    <div class="pricing-card-head">
+                        <h2 class="pricing-tier-name">Signature</h2>
+                        <span class="pricing-tier-badge pricing-badge-mint">MOST POPULAR</span>
+                    </div>
+
+                    <p class="pricing-tier-sub">2-PIECE SUIT, FROM</p>
+                    <p class="pricing-tier-price">&#8377;12,990</p>
+
+                    <ul class="pricing-tier-list">
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Everything in Essential</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Half-canvas construction</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Hand-finished buttonholes</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>One fitting session included</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Garment bag delivery</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Measurements saved for reorders</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="pricing-btn pricing-btn-mint">Book Signature &rarr;</a>
+                </article>
+
+                <!-- Tier 3: Heritage -->
+                <article class="pricing-card">
+                    <div class="pricing-card-head">
+                        <h2 class="pricing-tier-name">Heritage</h2>
+                        <span class="pricing-tier-badge">WEDDINGS &amp; OCCASIONS</span>
+                    </div>
+
+                    <p class="pricing-tier-sub">SHERWANI / BANDHGALA, FROM</p>
+                    <p class="pricing-tier-price">&#8377;24,990</p>
+
+                    <ul class="pricing-tier-list">
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Everything in Signature</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Full-canvas, hand-padded</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Zardozi or embroidery options</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Two fittings with a master tailor</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Dedicated stylist on WhatsApp</span>
+                        </li>
+                        <li>
+                            <svg class="tier-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Priority delivery slot</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="pricing-btn pricing-btn-outline">Book Heritage &rarr;</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Rate Card Table -->
+    <section class="rate-card-section" id="rate-card">
+        <div class="container rate-card-grid">
+            <!-- Left Copy & GST Note -->
+            <div class="rate-card-copy">
+                <div class="hero-eyebrow-wrap">
+                    <span class="eyebrow-line"></span>
+                    <p class="hero-eyebrow">RATE CARD</p>
+                </div>
+
+                <h2 class="section-title">
+                    Prices <em>by garment.</em>
+                </h2>
+
+                <p class="rate-card-desc">
+                    Stitching charges for each garment, with our fabric or with your own cloth.
+                </p>
+
+                <div class="gst-note-box">
+                    <svg class="gst-note-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <p>
+                        Prices exclude 18% GST (CGST 9% + SGST 9%). Atelier fabric is charged per metre at the price on the swatch.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Table -->
+            <div class="rate-table-card">
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>GARMENT</th>
+                            <th class="col-right">ATELIER FABRIC</th>
+                            <th class="col-right">YOUR OWN CLOTH</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="rate-garment">Formal shirt</td>
+                            <td class="col-right rate-atelier">&#8377;2,490</td>
+                            <td class="col-right rate-own">&#8377;1,290</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">Trousers</td>
+                            <td class="col-right rate-atelier">&#8377;1,990</td>
+                            <td class="col-right rate-own">&#8377;990</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">2-piece suit</td>
+                            <td class="col-right rate-atelier">&#8377;12,990</td>
+                            <td class="col-right rate-own">&#8377;6,990</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">3-piece suit</td>
+                            <td class="col-right rate-atelier">&#8377;18,990</td>
+                            <td class="col-right rate-own">&#8377;9,490</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">Kurta set</td>
+                            <td class="col-right rate-atelier">&#8377;4,990</td>
+                            <td class="col-right rate-own">&#8377;2,490</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">Sherwani / bandhgala</td>
+                            <td class="col-right rate-atelier">&#8377;24,990</td>
+                            <td class="col-right rate-own">&#8377;14,990</td>
+                        </tr>
+                        <tr>
+                            <td class="rate-garment">Blouse</td>
+                            <td class="col-right rate-atelier">&#8377;2,990</td>
+                            <td class="col-right rate-own">&#8377;1,490</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Add-on Charges Strip -->
+    <section class="addons-section">
+        <div class="container">
+            <div class="addons-grid">
+                <div class="addon-card">
+                    <span class="addon-label">Express 72-hour</span>
+                    <span class="addon-price">+40%</span>
+                </div>
+
+                <div class="addon-card">
+                    <span class="addon-label">Monogram embroidery</span>
+                    <span class="addon-price">&#8377;490</span>
+                </div>
+
+                <div class="addon-card">
+                    <span class="addon-label">Extra fitting session</span>
+                    <span class="addon-price">&#8377;690</span>
+                </div>
+
+                <div class="addon-card">
+                    <span class="addon-label">Visit beyond 30 km</span>
+                    <span class="addon-price">&#8377;199</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+{% include 'includes/footer.html' %}
+{% endblock %}
