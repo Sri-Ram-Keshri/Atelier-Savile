@@ -29,11 +29,13 @@
                 <li>
                     <a href="{% url 'website:about' %}" class="{% if request.resolver_match.url_name == 'about' %}nav-active{% endif %}">About</a>
                 </li>
-                <li><a href="#faq">FAQ</a></li>
+                <li>
+                    <a href="{% url 'website:faq' %}" class="{% if request.resolver_match.url_name == 'faq' %}nav-active{% endif %}">FAQ</a>
+                </li>
             </ul>
         </nav>
 
         <!-- Right CTA -->
-        <a href="#book-visit" class="btn btn-primary btn-sm">Book a visit &rarr;</a>
+        <a href="{% url 'website:contact' %}"class="btn btn-primary btn-sm">Book a visit &rarr;</a>
     </div>
 </header>
