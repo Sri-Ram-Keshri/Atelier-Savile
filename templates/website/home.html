@@ -28,8 +28,8 @@
                 </p>
 
                 <div class="hero-actions">
-                    <a href="#book-visit" class="btn btn-primary">Book a free measurement visit &rarr;</a>
-                    <a href="#services" class="btn btn-outline">Explore garments</a>
+                    <a href="{% url 'website:contact' %}" class="btn btn-primary">Book a free measurement visit &rarr;</a>
+                    <a href="{% url 'website:services' %}" class="btn btn-outline">Explore garments</a>
                 </div>
 
                 <div class="hero-stats">
@@ -153,13 +153,13 @@
                     </p>
                 </div>
 
-                <a href="#services" class="section-link">All services &rarr;</a>
+                <a href="{% url 'website:services' %}" class="section-link">All services &rarr;</a>
             </div>
 
             <!-- Bento Grid -->
             <div class="garments-bento">
                 <!-- Large Left Card -->
-                <a href="#" class="garment-card garment-card-lg">
+                <a href="{% url 'website:services' %}" class="garment-card garment-card-lg">
                     <img
                         src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"
                         alt="2-Piece Bespoke Suits"
@@ -179,7 +179,7 @@
                 <!-- Right 2x2 Grid -->
                 <div class="garments-subgrid">
                     <!-- Card 2: Formal Shirts -->
-                    <a href="#" class="garment-card">
+                    <a href="{% url 'website:services' %}" class="garment-card">
                         <img
                             src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80"
                             alt="Formal Shirts"
@@ -197,7 +197,7 @@
                     </a>
 
                     <!-- Card 3: Trousers & Pants -->
-                    <a href="#" class="garment-card">
+                    <a href="{% url 'website:services' %}" class="garment-card">
                         <img
                             src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=600&q=80"
                             alt="Trousers and Pants"
@@ -215,7 +215,7 @@
                     </a>
 
                     <!-- Card 4: Kurta Sets -->
-                    <a href="#" class="garment-card">
+                    <a href="{% url 'website:services' %}" class="garment-card">
                         <img
                             src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=600&q=80"
                             alt="Kurta Sets"
@@ -233,7 +233,7 @@
                     </a>
 
                     <!-- Card 5: Bandhgala & Sherwani -->
-                    <a href="#" class="garment-card">
+                    <a href="{% url 'website:services' %}" class="garment-card">
                         <img
                             src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=600&q=80"
                             alt="Bandhgala and Sherwani"
@@ -353,7 +353,7 @@
             </div>
 
             <div class="hiw-footer">
-                <a href="#" class="hiw-link">See the full 12-stage journey &rarr;</a>
+                <a href="{% url 'website:how_it_works' %}" class="hiw-link">See the full 12-stage journey &rarr;</a>
             </div>
         </div>
     </section>
@@ -677,42 +677,7 @@
     </section>
 
     <!-- Final CTA Banner Section -->
-    <section class="cta-banner-section" id="book-visit">
-        <div class="container">
-            <div class="cta-banner">
-                <!-- Decorative Dashed Rings -->
-                <div class="cta-ring cta-ring-outer" aria-hidden="true"></div>
-                <div class="cta-ring cta-ring-inner" aria-hidden="true"></div>
-
-                <!-- Left Copy -->
-                <div class="cta-banner-copy">
-                    <div class="hero-eyebrow-wrap">
-                        <span class="eyebrow-line"></span>
-                        <p class="hiw-eyebrow">YOUR FIRST FITTING</p>
-                    </div>
-
-                    <h2 class="cta-banner-title">
-                        The atelier comes to you &mdash; this week.
-                    </h2>
-
-                    <p class="cta-banner-desc">
-                        Book a free doorstep measurement visit. Bring your own cloth, or choose from 300+ fabrics.
-                    </p>
-                </div>
-
-                <!-- Right Actions -->
-                <div class="cta-banner-actions">
-                    <a href="#" class="cta-btn cta-btn-mint">Book a visit &rarr;</a>
-                    <a href="tel:+918041101984" class="cta-btn cta-btn-outline">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                        </svg>
-                        Call the atelier
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+    {% include 'includes/cta_banner.html' %}
 
 </main>
 {% include 'includes/footer.html' %}

@@ -97,6 +97,52 @@
   font-weight: 600;
 }
 
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-toggle {
+  display: none;
+  background: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-12);
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background-color: var(--warm-linen);
+    border-bottom: 1px solid var(--hairline);
+    padding: 16px 24px 20px;
+    gap: 6px;
+    box-shadow: 0 14px 32px rgba(17, 26, 20, 0.08);
+  }
+  .nav-links.is-open {
+    display: flex;
+  }
+  .nav-links a {
+    display: block;
+    padding: 10px 14px;
+  }
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;
@@ -1684,9 +1730,9 @@
 }
 
 /* Reversed Card Variant (Even Numbers: 02, 04, 06) */
-.service-feature-card-reverse .service-card-body {
+/* .service-feature-card-reverse .service-card-body {
   padding: 40px 32px;
-}
+} */
 
 .service-feature-card-reverse .service-card-body {
   padding: 40px 36px;

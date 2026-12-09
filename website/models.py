@@ -62,14 +62,14 @@ class VisitBooking(models.Model):
     ]
 
     full_name = models.CharField(max_length=120)
-    mobile_number = models.CharField(max_length=10)
+    mobile_number = models.CharField(max_length=15)
     garment = models.CharField(
         max_length=50,
         choices=GARMENT_CHOICES,
         default='2-Piece Suits'
     )
     preferred_date = models.DateField()
-    area_pincode = models.CharField(max_length=6)
+    area_pincode = models.CharField(max_length=120)
     preferred_time = models.CharField(
         max_length=30,
         choices=TIME_SLOT_CHOICES,

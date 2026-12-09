@@ -42,11 +42,11 @@
             <div>
                 <h3 class="footer-heading">EXPLORE</h3>
                 <ul class="footer-links">
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#how-it-works">How It Works</a></li>
-                    <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="{% url 'website:services' %}">Services</a></li>
+                    <li><a href="{% url 'website:how_it_works' %}">How It Works</a></li>
+                    <li><a href="{% url 'website:pricing' %}">Pricing</a></li>
+                    <li><a href="{% url 'website:about' %}">About</a></li>
+                    <li><a href="{% url 'website:faq' %}">FAQ</a></li>
                     <li><a href="{% url 'website:contact' %}">Contact</a></li>
                 </ul>
             </div>

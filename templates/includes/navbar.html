@@ -12,8 +12,8 @@
         </a>
 
         <!-- Center Navigation -->
-        <nav>
-            <ul class="nav-links">
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="nav-menu">
                 <li>
                     <a href="{% url 'website:home' %}" class="{% if request.resolver_match.url_name == 'home' %}nav-active{% endif %}">Home</a>
                 </li>
@@ -35,7 +35,29 @@
             </ul>
         </nav>
 
-        <!-- Right CTA -->
-        <a href="{% url 'website:contact' %}"class="btn btn-primary btn-sm">Book a visit &rarr;</a>
+        <!-- Right CTA & Mobile Toggle -->
+        <div class="navbar-actions">
+            <a href="{% url 'website:contact' %}" class="btn btn-primary btn-sm">Book a visit &rarr;</a>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
     </div>
 </header>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('nav-toggle');
+    const menu = document.getElementById('nav-menu');
+    if (toggle && menu) {
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+});
+</script>
